@@ -1,51 +1,52 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:183A75,100:00D4FF&height=220&section=header&text=SALIM%20ZEBOUDJ&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=INFORMATIQUE%20%7C%20INTELLIGENCE%20ARTIFICIELLE&descAlignY=55&descSize=17" alt="Salim Zeboudj — informatique et intelligence artificielle" />
+<img src="./exec-8b6763b8-f619-4fb0-97ef-91909c2df53b.png" width="100%" alt="Réseau neuronal lumineux bleu et violet" />
 
-### 👨‍💻 Étudiant en informatique · Futur professionnel de l’IA
+# SALIM ZEBOUDJ
 
-🎓 **Licence 3 Informatique — Université Sorbonne Paris Nord**
+### INFORMATIQUE &nbsp; / &nbsp; INTELLIGENCE ARTIFICIELLE
 
-🚀 **À la recherche d’une alternance en intelligence artificielle**
+**Construire aujourd’hui. Apprendre pour demain.**
 
-📅 **À partir de septembre 2027**
+![Alternance](https://img.shields.io/badge/ALTERNANCE_IA-SEPTEMBRE_2027-6E42D9?style=for-the-badge)
+![Formation](https://img.shields.io/badge/LICENCE_3-INFORMATIQUE-007CBE?style=for-the-badge)
+
+Université Sorbonne Paris Nord
 
 </div>
 
 ---
 
-## 🧠 À propos de moi
+### 01 &nbsp; / &nbsp; À PROPOS
 
-Je suis Salim, étudiant en informatique. Je souhaite construire des solutions concrètes et développer mes compétences en **intelligence artificielle**, en m’appuyant sur mes connaissances en programmation, systèmes et réseaux.
+Je suis étudiant en informatique et je souhaite construire des solutions concrètes en intelligence artificielle. Mes bases en programmation, systèmes et réseaux nourrissent ma curiosité pour la conception de technologies utiles et fiables.
 
-🎯 Mon objectif : rejoindre une équipe en **alternance dès septembre 2027** pour apprendre, contribuer et relever de nouveaux défis.
+> **Je recherche une alternance en intelligence artificielle à partir de septembre 2027.**
 
-## ⚡ Mes compétences
+### 02 &nbsp; / &nbsp; COMPÉTENCES
+
+**Programmation** &nbsp; · &nbsp; Python &nbsp; / &nbsp; C  
+**Systèmes** &nbsp; · &nbsp; Linux &nbsp; / &nbsp; Administration système  
+**Fondamentaux** &nbsp; · &nbsp; Réseaux &nbsp; / &nbsp; Cryptographie
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0B1026?style=for-the-badge&logo=python&logoColor=00D4FF)
-![C](https://img.shields.io/badge/C-0B1026?style=for-the-badge&logo=c&logoColor=00D4FF)
-![Linux](https://img.shields.io/badge/Linux-0B1026?style=for-the-badge&logo=linux&logoColor=00D4FF)
-
-![Réseaux](https://img.shields.io/badge/Réseaux-183A75?style=for-the-badge)
-![Administration système](https://img.shields.io/badge/Administration_système-183A75?style=for-the-badge)
-![Cryptographie](https://img.shields.io/badge/Cryptographie-183A75?style=for-the-badge)
+![Python](https://img.shields.io/badge/PYTHON-10132A?style=for-the-badge&logo=python&logoColor=40CFFF)
+![C](https://img.shields.io/badge/C-10132A?style=for-the-badge&logo=c&logoColor=40CFFF)
+![Linux](https://img.shields.io/badge/LINUX-10132A?style=for-the-badge&logo=linux&logoColor=40CFFF)
 
 </div>
 
-## 🚀 Ma direction
+### 03 &nbsp; / &nbsp; EN CONSTRUCTION
 
-Je construis progressivement mon portfolio pour partager mes projets et documenter mon évolution vers l’intelligence artificielle.
+Ce portfolio évoluera avec mes projets, mes expérimentations et mon apprentissage de l’IA. Chaque dépôt sera une occasion de partager une démarche et une solution.
 
-## 🤝 Travaillons ensemble
-
-Je suis ouvert aux échanges et aux opportunités d’alternance en IA **à partir de septembre 2027**.
+---
 
 <div align="center">
 
-### Transformer la curiosité en projets. 🚀
+**Ouvert aux échanges et aux opportunités d’alternance · Septembre 2027**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:183A75,100:0B1026&height=100&section=footer" alt="" />
+✦ &nbsp; CURIOSITÉ &nbsp; / &nbsp; CODE &nbsp; / &nbsp; CRÉATION &nbsp; ✦
 
 </div>
